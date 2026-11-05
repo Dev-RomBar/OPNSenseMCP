@@ -1,5 +1,7 @@
 # OPNsense MCP Server
 
+Status: Production
+
 > **Read-only fork** of [vespo92/OPNSenseMCP](https://github.com/vespo92/OPNSenseMCP).
 > It can never change the firewall:
 >
@@ -381,4 +383,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Version**: 0.8.2 | **Status**: Production Ready | **Last Updated**: August 2025
+**Version**: 0.8.2 | **Last Updated**: August 2025
