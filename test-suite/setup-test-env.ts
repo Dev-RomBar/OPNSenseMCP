@@ -42,7 +42,7 @@ async function setupTestEnvironment() {
       
       console.log('Current configuration:');
       console.log(`  Host: ${process.env.OPNSENSE_HOST}`);
-      console.log(`  API Key: ${process.env.OPNSENSE_API_KEY?.substring(0, 8)}...`);
+      console.log('  API Key: set');
       console.log(`  DMZ Interface: ${process.env.DMZ_INTERFACE || 'igc3_vlan6 (default)'}\n`);
       
       const reconfigure = await prompt('Would you like to reconfigure? (y/N): ');

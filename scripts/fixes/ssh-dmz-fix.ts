@@ -70,8 +70,8 @@ async function fixDMZNow() {
     
     if (error.message.includes('ENOTFOUND')) {
       console.log('\n📝 Check your SSH settings in .env:');
-      console.log(`  OPNSENSE_SSH_HOST=${process.env.OPNSENSE_SSH_HOST}`);
-      console.log(`  OPNSENSE_SSH_USERNAME=${process.env.OPNSENSE_SSH_USERNAME}`);
+      console.log('  - OPNSENSE_SSH_HOST');
+      console.log('  - OPNSENSE_SSH_USERNAME');
     } else if (error.message.includes('Authentication')) {
       console.log('\n📝 SSH authentication failed. Check:');
       console.log('  - Username and password are correct');

@@ -4,6 +4,7 @@ import { OPNSenseAPIClient } from '../../api/client.js';
 import { InterfaceMapper } from '../../utils/interface-mapper.js';
 import SSHExecutor from '../ssh/executor.js';
 import { parseStringPromise, Builder } from 'xml2js';
+import { randomUUID } from 'node:crypto';
 import { logger } from '../../utils/logger.js';
 
 // NAT Rule Types
@@ -179,11 +180,7 @@ export class NATResource {
    * Generate UUID for new rules
    */
   private generateUUID(): string {
-    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
-      const r = Math.random() * 16 | 0;
-      const v = c === 'x' ? r : (r & 0x3 | 0x8);
-      return v.toString(16);
-    });
+    return randomUUID();
   }
 
   // ==================== Outbound NAT Methods (SSH Implementation) ====================
